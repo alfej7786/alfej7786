@@ -8,7 +8,7 @@
 - 🔭 Completed Angela Yu's Complete 2023 Web Development Bootcamp
 - 🔭 Created a responsive Personal Portfolio website
 - 🌱 React, DSA, OOP
-- 🥅 2024 Goals: I'm looking to build some projects, develop my portfolio and better job
+- 🥅 2027 Goals: I'm looking to build some projects, develop my portfolio and better job
 <hr>
 
 <h3 align="left">Languages and Tools:</h3>
